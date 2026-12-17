@@ -1,0 +1,137 @@
+{
+  "username": "favdrizz",
+  "headerName": "FAVDRIZZ",
+  "role": "Vibecoder & Prompt Engineer · SA-MP+ Builder",
+  "location": "Istanbul, Turkey",
+  "avatar": {
+    "path": "profile/avatar.jpg",
+    "gridSize": 40,
+    "crop": {
+      "left": 0,
+      "top": 0,
+      "width": 1,
+      "height": 1
+    },
+    "contrast": 1.25,
+    "backgroundCutoff": 0.05
+  },
+  "about": [
+    {
+      "message": "building SA-MP+ client addons, ASI mods & custom tooling",
+      "date": "today"
+    },
+    {
+      "message": "vibecoding AI workflows & prompt engineering systems",
+      "date": "this week"
+    },
+    {
+      "message": "shipping FIX SAMP updates & Discord RPC integrations",
+      "date": "last month"
+    },
+    {
+      "message": "automating translation, 3D mapping & server scripts in Python",
+      "date": "2025"
+    },
+    {
+      "message": "modding GTA San Andreas & open.mp client extensions",
+      "date": "2024"
+    },
+    {
+      "message": "init: vibecoder, prompt engineer & SA-MP+ builder, Istanbul",
+      "date": "2023"
+    }
+  ],
+  "stack": [
+    { "name": "Python", "slug": "python" },
+    { "name": "C++", "slug": "cplusplus" },
+    { "name": "JavaScript", "slug": "javascript" },
+    { "name": "TypeScript", "slug": "typescript" },
+    { "name": "Node.js", "slug": "nodedotjs" },
+    { "name": "Lua", "slug": "lua" },
+    { "name": "Git", "slug": "git" },
+    { "name": "Docker", "slug": "docker" },
+    { "name": "Blender", "slug": "blender" },
+    { "name": "OpenAI", "slug": "openai" },
+    { "name": "Anthropic", "slug": "anthropic" },
+    { "name": "Gemini", "slug": "googlegemini" },
+    { "name": "Cursor", "slug": "cursor" },
+    { "name": "GH Actions", "slug": "githubactions" },
+    { "name": "Linux", "slug": "linux" },
+    { "name": "Discord", "slug": "discord" }
+  ],
+  "projects": [],
+  "links": [
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "handle": "@favdrizz",
+      "url": "https://instagram.com/favdrizz",
+      "icon": "instagram"
+    },
+    {
+      "id": "github",
+      "label": "GitHub",
+      "handle": "favdrizz",
+      "url": "https://github.com/favdrizz",
+      "icon": "github"
+    },
+    {
+      "id": "linkedin",
+      "label": "LinkedIn",
+      "handle": "in/favdrizz",
+      "url": "https://linkedin.com/in/favdrizz",
+      "icon": "linkedin"
+    },
+    {
+      "id": "email",
+      "label": "Email",
+      "handle": "favdrizz@gmail.com",
+      "url": "mailto:favdrizz@gmail.com",
+      "icon": "mail"
+    }
+  ],
+  "footer": {
+    "command": "git push origin main",
+    "doneText": "Everything up-to-date"
+  },
+  "theme": {
+    "light": {
+      "card": "#FBF3EC",
+      "cardInner": "#F4E8DF",
+      "border": "#EAD3CC",
+      "text": "#1E0B0C",
+      "secondary": "#7A5E5A",
+      "accent": "#E1141A",
+      "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B10"],
+      "portraitShades": [
+        "#F1E2DD",
+        "#F9DCD4",
+        "#F7C2B9",
+        "#F2988F",
+        "#EA625C",
+        "#E1141A",
+        "#B00D13",
+        "#6D070B"
+      ]
+    },
+    "dark": {
+      "card": "#140A0B",
+      "cardInner": "#1D0E10",
+      "border": "#2E1A1C",
+      "text": "#FBF3EC",
+      "secondary": "#A98F8B",
+      "accent": "#FF5A5E",
+      "squares": ["#24100F", "#5A0D12", "#9A1218", "#E1141A", "#FF5A5E"],
+      "portraitShades": [
+        "#24100F",
+        "#3D0B0E",
+        "#5E0D12",
+        "#861117",
+        "#B51319",
+        "#E1141A",
+        "#FF5A5E",
+        "#FFA5A1"
+      ]
+    }
+  }
+}
